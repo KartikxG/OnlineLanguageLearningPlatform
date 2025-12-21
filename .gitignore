@@ -1,0 +1,10 @@
+/bin
+/*.db
+/database/olp.db
+*.log
+*.class
+*.idea/
+.vscode/
+.DS_Store
+/tmp
+*.jar
